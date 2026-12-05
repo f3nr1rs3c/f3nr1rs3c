@@ -10,8 +10,8 @@
         <p>
             <strong>
                 🛡️ | Offensive Security Engineer<br>
-                ⚔️ | Penetration Tester<br>
-                🛠️ | Offensive Developer<br>
+                👨‍💻 | Offensive Developer<br>
+                🛠️ | Hardware Security Researcher<br>
                 ✍️ | Cyber Security Technical Writer<br>
             </strong>
         </p>
