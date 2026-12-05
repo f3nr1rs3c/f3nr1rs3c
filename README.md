@@ -9,7 +9,7 @@
 <div align=left>
         <p>
             <strong>
-                🛡️ | Offensive Security Engineer<br>
+                ⚔️ | Offensive Security Engineer<br>
                 👨‍💻 | Offensive Developer<br>
                 🛠️ | Hardware Security Researcher<br>
                 ✍️ | Cyber Security Technical Writer<br>
