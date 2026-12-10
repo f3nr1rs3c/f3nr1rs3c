@@ -1,4 +1,5 @@
-![1500x500](https://github.com/user-attachments/assets/941aa844-1ba5-4aa8-b52f-f81af8fb8cc5)
+<img width="2048" height="768" alt="Kızıl Gölgelerde Siber Güvenlik" src="https://github.com/user-attachments/assets/34c3932b-fef6-4269-a655-72938b908784" />
+
 
 
 [![](https://visitcount.itsvg.in/api?id=f3nr1rs3c&icon=1&color=4)](https://visitcount.itsvg.in)
